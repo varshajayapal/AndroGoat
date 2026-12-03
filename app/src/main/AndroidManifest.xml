@@ -78,7 +78,7 @@
         <receiver
             android:name=".ShowDataReceiver"
             android:enabled="true"
-            android:exported="true" />
+            android:exported="false" />
 
         <activity
             android:name=".HardCodeActivity"
